@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Software Engineer, integrations and AI agents
 ---------------------------------------------
 
-I work where the product meets the customer. Most recently I was an Integration Engineer at AirOps, building connectors and MCP servers, debugging OAuth and auth flows, and helping teams put AI agents to work. Before engineering I founded a startup and sold as an Account Executive, so I'm as comfortable on a customer call as I am in the codebase.
+"My job is to make sure everything lands nice and safely." That was my promise on every customer kickoff as an Integration Engineer at AirOps, where I connected AI agents to the systems where companies actually publish their work. Most of the job was turning vague wishes into a clear plan before anyone built the wrong thing, then chasing bugs down to the last header. I know when to let the model run and when to write plain, predictable code instead, and a green checkmark doesn't count until I've seen the result with my own eyes. I've been a founder, an AE, and now an engineer, and the job has always been the same: figure out what people actually need, then make sure it lands.
 
 *   🌴  I'm based in California (LA, open to relocating to the SF Bay Area)
 *   🔌  I work on integrations, auth, MCP servers, and AI agents
